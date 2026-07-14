@@ -1,0 +1,6 @@
+{
+  "name": "Water Hardness Lab",
+  "description": "An interactive chemistry laboratory simulation and educational portal on determining water hardness through EDTA titration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

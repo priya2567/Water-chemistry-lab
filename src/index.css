@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: "Playfair Display", Georgia, ui-serif, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom glassware styles and keyframes for bubbles / liquids */
+@keyframes drip {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  80% {
+    transform: translateY(180px) scale(0.8);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(190px) scale(0);
+    opacity: 0;
+  }
+}
+
+.animate-drip {
+  animation: drip 0.5s linear infinite;
+}
+
+@keyframes bubble {
+  0% {
+    transform: translateY(0) translateX(0);
+    opacity: 0;
+  }
+  50% {
+    opacity: 0.5;
+  }
+  100% {
+    transform: translateY(-40px) translateX(var(--bubble-x, 4px));
+    opacity: 0;
+  }
+}
+
+.animate-bubble {
+  animation: bubble 1.5s ease-in-out infinite;
+}
+
